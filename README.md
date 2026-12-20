@@ -1,2 +1,2 @@
 # Plugins
-Endstone plugins used in the SchleroGen server.
+PowerNukkitX plugins used in the SchleroGen server.
